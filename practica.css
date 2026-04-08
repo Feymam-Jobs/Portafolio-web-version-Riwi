@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&family=Work+Sans:wght@100;300;400;600;800&display=swap');
+*{
+    box-sizing: border-box;
+    font-family: 'Work Sans';
+    margin: 0;
+    padding: 0;
+}
+html{
+    /* me permite deslizar cuando hago clic en los links del menu */
+    scroll-behavior: smooth;
+}
+/* MENU */
+.contenedor-de-encabezado{
+    background: #1e2326;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 99;
+}
+.contenedor-de-encabezado header{
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+.contenedor-de-encabezado header .logo a{
+    font-family: 'Righteous';
+    font-size: 36px;
+    color: #566891;
+    text-decoration: none;
+}
+.contenedor-de-encabezado header ul{
+    display: flex;
+    list-style: none;
+}
+.contenedor-de-encabezado header nav ul li a{
+    text-align: none;
+    color: #fff;
+    margin: 0 15px;
+    padding: 3px;
+    transition: .5s;
+    text-decoration: none;
+}
+.contenedor-de-encabezado header nav ul li a:hover{
+    color: #58528b;
+}
+.nav-responsive{
+    background-color: #484577;
+    color:#fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+}
+/* SECCION I N I C I O */
+
+.inicio .contenido-banner{
+    padding: 20px;
+    background-color: #1e2326;
+    max-width: 350px;
+    margin: auto;
+    text-align: center;
+    border-radius: 40px;
+}
+.inicio .contenido-banner img{
+    margin-top: 40px;
+    border: 10px solid #444cb9;
+    display: block;
+    width: 80%;
+    margin: auto;
+    border-radius: 100%;
+}
+
+
+.sex-april {
+    color: #ff5733;                /* Color del texto */
+    background-color: #f0f0f0;    /* Color de fondo */
+    padding: 10px;
+}
+
+.imagen-artemisa {
+    width: 100%;
+    height: auto;
+}
+
