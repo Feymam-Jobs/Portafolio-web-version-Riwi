@@ -11,7 +11,7 @@ html{
 }
 /* MENU */
 .contenedor-de-encabezado{
-    background: #1e2326;
+    background: #d9e0e4;
     position: fixed;
     width: 100%;
     top: 0;
@@ -57,9 +57,19 @@ html{
 }
 /* SECCION I N I C I O */
 
+.inicio {
+    background: linear-gradient(to top, rgba(30,35,38,.8), rgba(30,35,38,1)),
+    url(imagen-desarrollador.png);
+    background-size: cover;
+    height: 100vh;
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
 .inicio .contenido-banner{
     padding: 20px;
-    background-color: #1e2326;
+    background-color: #485157;
     max-width: 350px;
     margin: auto;
     text-align: center;
@@ -67,22 +77,27 @@ html{
 }
 .inicio .contenido-banner img{
     margin-top: 40px;
-    border: 10px solid #444cb9;
+    border: 10px solid #718a85;
     display: block;
     width: 80%;
     margin: auto;
     border-radius: 100%;
 }
 
-
-.sex-april {
-    color: #ff5733;                /* Color del texto */
-    background-color: #f0f0f0;    /* Color de fondo */
-    padding: 10px;
+.inicio .contenido-banner h1 {
+    margin-top: 40px;
+    font-size: 42px;
+    font-family: normal;
 }
 
-.imagen-artemisa {
-    width: 100%;
-    height: auto;
+.inicio .contenido-banner a{
+    color: #fff;
+    display: inline-block;
+    text-decoration: none;
 }
+
+.inicio .contenido-banner a:hover{
+    background-color: #1cb698;
+}
+
 

@@ -8,14 +8,7 @@
     <link rel="stylesheet" href="practica.css">
     <title>Semana 1</title>
 
-<center>
 
-<article>
-
-   <h1 class="sex-april">Bienvenido a este panel mi llave</h1>
-
-</article>
-</center>
 </head>
 
 <body>
@@ -31,7 +24,7 @@
                     <li><a href="#inicio" onclick="selecionar()">INICIO</a></li>
                     <li><a href="#sobremi" onclick="selecionar()">SOBRE MI</a></li>
                     <li><a href="#portafolio" onclick="selecionar()">PORTAFOLIO</a></li>
-                    <li><a href="#skills" onclick="selecionar()">MASCOTAS</a></li>
+                    <li><a href="/MASCOTAS.HTML" onclick="selecionar()">MASCOTAS</a></li>
                     <li><a href="#contacto" onclick="selecionar()">CONTACTO</a></li>
                 </ul>
             </nav>
@@ -41,15 +34,37 @@
         </header>
      </div>
     
-     <center>
-        
+     
+         <!-- SECCION INICIO -->
+    <section id="inicio" class="inicio">
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="/unnamed.jpg" alt="">
+            </div>
+            <h1>Isaias Cañate</h1>
+            <h2>Desarrollador de Software - Experto en Diseño Web</h2>
+          
+    </section>
+      
 
-<article>
-
-
-   <img src="nasa-artemis-1200x675.jpg" alt="Esta es la imagen principal y ya">
-</article>
-</center>
+   <!-- SECCION DE CONTACTO -->
+   <section id="contacto" class="contacto">
+    <div class="contenido-seccion">
+        <h2>CONTACTO</h2>
+      <div class="filas">
+        <!-- Formulario -->
+      </div class="col">
+      <form id="miFormulario" action="pagina.php" class="fs-form" target="_top" method="post">
+        <input type="text" name="nombre" placeholder="Tu Nombre:" required>
+        <input type="text" name="email" placeholder="Correo:" required>
+        <input type="text" name="telefono" placeholder="Numero de telefono:" required>
+        <input type="text" name="solicitud" placeholder="Tu Solicitud:" required>
+        <input type="submit" value="Enviar">
+      </form>
+      </div>
+      </div>  
+    </div>
+   </section>
 
 </body>
 </html>
