@@ -67,7 +67,7 @@ html{
     align-items: center;
 }
 
-.inicio .contenido-banner{
+ .contenido-banner{
     padding: 20px;
     background-color: #485157;
     max-width: 350px;
@@ -96,8 +96,41 @@ html{
     text-decoration: none;
 }
 
-.inicio .contenido-banner a:hover{
+.inicio, .contenido-banner a:hover{
     background-color: #1cb698;
 }
 
+.contenido-btn{
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;    /* Centrado vertical */
+    height: 10vh;  
+    padding: 10px;       /* Altura total de la pantalla */
+
+}
+
+button:hover{
+  vertical-align: middle; /* Aligns button vertically within the line-height */
+  padding: 16px 20px;
+  cursor: pointer;
+  
+}
+
+
+
+.lienzo{
+  background-color: #424266;
+  /* Green */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
 
