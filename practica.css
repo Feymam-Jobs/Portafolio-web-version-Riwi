@@ -116,7 +116,41 @@ button:hover{
   
 }
 
+input[type="submit"] {
+    background-color: rgb(42, 42, 71);
+    width: 100px;
+    display: block;
+    margin: 0px auto;
+    border: none;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    color:white;
+    margin-top: 15px;
+    padding: 15px ;
+    text-align: center ;
+    cursor: pointer;
+}
 
+input[type="submit"]:hover {
+    background-color: #1cb698;
+   
+}
+
+input:focus {
+    background-color: rgb(179, 179, 179);
+}
+
+input {
+    background-color: rgb(138, 135, 138);
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
 
 .lienzo{
   background-color: #424266;
@@ -134,3 +168,36 @@ button:hover{
   transition: all 0.3s ease;
 }
 
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  background: var(--color-principal);
+}
+
+input:hover {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.94);
+}
+
+label {
+    position: absolute;
+    top: 10px; /* Ajusta la posición vertical */
+    left: 10px; /* Ajusta la posición horizontal */
+    transition: all 0.3s;
+
+}
+
+input {
+    padding-top: 20px; /* Espacio para que el label no tape el texto */
+}
